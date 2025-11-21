@@ -6,11 +6,11 @@ permissions:
 
 on:
   push:
-    branches: [ main ]
+    branches: [ desarrollo ]
     tags:
       - "v*.*.*"
   pull_request:
-    branches: [ main ]
+    branches: [ desarrollo ]
 
 jobs:
   test:
